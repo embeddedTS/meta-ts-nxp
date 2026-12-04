@@ -1,4 +1,4 @@
 UBOOT_SRC:tsimx ?= "git://github.com/embeddedTS/u-boot-imx.git;protocol=https"
-SRCBRANCH:tsimx = "lf_v2025.04"
+SRCBRANCH:tsimx = "lf_v2026.04"
 LOCALVERSION:tsimx ?= "-${SRCBRANCH}"
-SRCREV:tsimx = "c82b6530bb7d83a1d18541e6c7c9c65d7361002e"
+SRCREV:tsimx = "77b0dd4f8129228b6ee18e2c808190f5976034d1"
