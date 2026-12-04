@@ -55,3 +55,7 @@ WKS_FILE_DEPENDS:append:imx-nxp-bsp = " imx-m33-demos u-boot-default-script"
 IMAGE_BOOT_FILES:append:imx-nxp-bsp = " \
     boot.scr-${MACHINE};boot.scr \
 "
+
+MACHINE_EXTRA_RDEPENDS = " \
+    silod \
+"
