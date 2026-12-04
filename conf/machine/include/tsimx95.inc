@@ -1,10 +1,11 @@
 require conf/machine/include/imx-base.inc
 require conf/machine/include/arm/armv8-2a/tune-cortexa55.inc
 
-MACHINEOVERRIDES =. "tsimx95:mx95:tsimx:"
+MACHINEOVERRIDES =. "mx95:tsimx:tximx95:"
 
 MACHINE_FEATURES += "pci wifi bluetooth optee"
 MACHINE_FEATURES:append:use-nxp-bsp = " nxpwifi-all-pcie nxpwifi-all-sdio jailhouse dpdk xen"
+
 KERNEL_DEVICETREE = " \
     freescale/${KERNEL_DEVICETREE_BASENAME}.dtb \
 "
