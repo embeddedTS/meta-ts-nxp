@@ -24,7 +24,7 @@ curl http://commondatastorage.googleapis.com/git-repo-downloads/repo  > ~/bin/re
 chmod a+x ~/bin/repo
 
 # Either execute this in each shell or add to ~/.bashrc
-PATH=${PATH}:~/bin
+PATH=~/bin:${PATH}
 ```
 
 ### Download the BSP
@@ -32,7 +32,7 @@ PATH=${PATH}:~/bin
 ```bash
 mkdir wrynose
 cd wrynose
-repo init -u https://github.com/nxp-imx/imx-manifest -b imx-linux-wrynose -m imx-6.12.34-2.1.0.xml
+repo init -u https://github.com/nxp-imx/imx-manifest -b imx-linux-wrynose -m imx-6.18.37-2.1.0.xml
 repo sync
 
 # Add in meta-ts-nxp layer
