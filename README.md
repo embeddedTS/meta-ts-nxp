@@ -15,7 +15,7 @@ The following development boards were tested in this release.
 
 ## Getting Started
 
-This is based on NXP's instructions [here](https://github.com/nxp-imx/imx-manifest/tree/imx-linux-walnascar).
+This is based on NXP's instructions [here](https://github.com/nxp-imx/imx-manifest/tree/imx-linux-wrynose).
 
 ### Install Repo
 ```bash
@@ -30,13 +30,13 @@ PATH=${PATH}:~/bin
 ### Download the BSP
 
 ```bash
-mkdir walnascar
-cd walnascar
-repo init -u https://github.com/nxp-imx/imx-manifest -b imx-linux-walnascar -m imx-6.12.34-2.1.0.xml
+mkdir wrynose
+cd wrynose
+repo init -u https://github.com/nxp-imx/imx-manifest -b imx-linux-wrynose -m imx-6.12.34-2.1.0.xml
 repo sync
 
 # Add in meta-ts-nxp layer
-git clone https://github.com/embeddedTS/meta-ts-nxp.git -b walnascar sources/meta-ts-nxp/
+git clone https://github.com/embeddedTS/meta-ts-nxp.git -b wrynose sources/meta-ts-nxp/
 ln -sf sources/meta-ts-nxp/tsimx-setup-release.sh imx-setup-release.sh
 ```
 
