@@ -1,7 +1,7 @@
 require conf/machine/include/imx-base.inc
 require conf/machine/include/arm/armv8-2a/tune-cortexa55.inc
 
-MACHINEOVERRIDES =. "mx95:tsimx:tximx95:"
+MACHINEOVERRIDES =. "mx95:tsimx:tsimx95:"
 
 MACHINE_FEATURES += "pci wifi bluetooth optee"
 MACHINE_FEATURES:append:use-nxp-bsp = " nxpwifi-all-pcie nxpwifi-all-sdio jailhouse dpdk xen"
@@ -57,4 +57,5 @@ IMX_DEFAULT_BSP = "nxp"
 
 MACHINE_EXTRA_RDEPENDS = " \
     silod \
+    tssupervisorupdate \
 "
