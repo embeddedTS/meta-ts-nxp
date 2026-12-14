@@ -58,4 +58,5 @@ IMAGE_BOOT_FILES:append:imx-nxp-bsp = " \
 
 MACHINE_EXTRA_RDEPENDS = " \
     silod \
+    tssupervisorupdate \
 "
