@@ -1,4 +1,4 @@
-SRCREV:tsimx = "5a4da0ae475942ac04541fa759b107f2bf9f7288"
+SRCREV:tsimx = "000f5051f7ded3878b7b0f9f911d78992d3e3529"
 SRCBRANCH:tsimx = "lf-6.18.y"
 SRC_URI:tsimx = "git://github.com/embeddedTS/linux-tsimx;protocol=https;branch=${SRCBRANCH}"
 
